@@ -1,7 +1,3 @@
-
-
-https://github.com/user-attachments/assets/5dc71faf-7d1f-41f2-9c2a-f563e03497ff
-
 # Platformer | Movement, traps and combat
 
 A 2D platformer prototype with movement, jumping, hazards and room-based exploration.
@@ -11,6 +7,10 @@ A 2D platformer prototype with movement, jumping, hazards and room-based explora
 ![Gameplay preview](media/gameplay.png)
 
 ## Gameplay
+
+**Gameplay preview** (30-second excerpt; full recording linked below)
+
+https://github.com/user-attachments/assets/5dc71faf-7d1f-41f2-9c2a-f563e03497ff
 
 - [Watch gameplay recording 1](media/gameplay-1.mp4)
 
